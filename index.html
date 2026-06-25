@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+
+<html lang="it">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Limiti dal grafico - esercizi progressivi</title>
+<style>
+:root{--bg:#f4f7fb;--card:#fff;--text:#1f2937;--muted:#64748b;--line:#d8e2ef;--blue:#2563eb;--red:#dc2626;--dash:#475569;--soft:#eaf2ff;--ok:#166534;--okbg:#dcfce7;--warn:#92400e;--warnbg:#fef3c7}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}header{background:linear-gradient(135deg,#1d4ed8,#7c3aed);color:white;text-align:center;padding:34px 18px}header h1{margin:0 0 8px;font-size:clamp(1.8rem,4vw,3rem)}header p{max-width:960px;margin:0 auto;font-size:1.05rem;opacity:.95}main{max-width:1120px;margin:24px auto;padding:0 14px 42px}.box,.card{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 8px 20px rgba(15,23,42,.06);padding:20px;margin-bottom:22px}.section-title{background:#172554;color:white;border-radius:18px;padding:20px;margin:28px 0 18px}.section-title h2{color:white;margin:0 0 8px}.section-title p{margin:0;opacity:.95}h2{margin:0 0 8px;color:#172554;font-size:1.45rem}h3{color:#1e3a8a;margin:16px 0 8px}.tag{display:inline-block;background:var(--soft);color:#1d4ed8;border:1px solid #bfdbfe;border-radius:999px;padding:4px 10px;font-size:.86rem;font-weight:bold;margin-bottom:8px}.grid{display:grid;grid-template-columns:1.12fr .88fr;gap:18px;align-items:start}@media(max-width:850px){.grid{grid-template-columns:1fr}}.graphbox{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px;overflow:auto}svg{width:100%;max-width:640px;height:auto;display:block;margin:auto;background:#fff}.axis{stroke:#111827;stroke-width:1.7}.gridline{stroke:#e5e7eb;stroke-width:1}.tick{stroke:#111827;stroke-width:1}.label{font-size:13px;fill:#111827}.smalllabel{font-size:11px;fill:#334155}.curve{fill:none;stroke:var(--red);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}.asym{stroke:var(--dash);stroke-width:2;stroke-dasharray:7 6}.asymLabel{fill:#334155;font-size:14px;font-weight:bold}.hole{fill:white;stroke:var(--red);stroke-width:3}.dot{fill:var(--red);stroke:white;stroke-width:2}.questions{background:#f8fafc;border:1px solid var(--line);border-radius:14px;padding:14px}.questions ol{padding-left:22px;margin:8px 0}.formula{font-family:Georgia,'Times New Roman',serif;background:white;border:1px solid #e5e7eb;border-radius:10px;padding:7px 9px;margin:7px 0;display:block}details{background:white;border:1px solid var(--line);border-radius:14px;margin-top:14px;padding:12px}summary{cursor:pointer;font-weight:bold;color:#1d4ed8}.answer{margin-top:12px}.answer ul{padding-left:22px}.method{background:var(--warnbg);border:1px solid #fde68a;border-radius:14px;padding:14px;margin-top:12px}.ok{background:var(--okbg);border:1px solid #86efac;border-radius:14px;padding:12px;margin-top:10px}.small{color:var(--muted);font-size:.94rem}.legend{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;font-size:.9rem;color:#334155}.pill{border:1px solid var(--line);border-radius:999px;padding:3px 8px;background:white}.red{color:var(--red);font-weight:bold}.table{width:100%;border-collapse:collapse;margin-top:10px}.table th,.table td{border:1px solid var(--line);padding:7px;text-align:left}.table th{background:#eff6ff}footer{text-align:center;color:#64748b;padding:26px}
+</style>
+</head>
+<body>
+<header>
+<h1>Limiti partendo dal grafico</h1>
+<p>Prima si osserva il disegno. Poi si decide quali limiti studiare. Non serve la formula: serve leggere il comportamento della curva rossa.</p>
+</header>
+<main>
+<section class="box">
+<h2>Metodo unico</h2>
+<ol>
+<li>Osserva cosa succede per <strong>x → −∞</strong> e per <strong>x → +∞</strong>.</li>
+<li>Cerca le rette tratteggiate: sono asintoti e indicano punti importanti.</li>
+<li>Cerca interruzioni, pallini vuoti, pallini pieni o salti.</li>
+<li>Per ogni punto particolare studia sempre <strong>limite sinistro</strong> e <strong>limite destro</strong>.</li>
+</ol>
+<div class="legend"><span class="pill"><span class="red">rosso</span> = funzione</span><span class="pill">linea tratteggiata = asintoto</span><span class="pill">○ = buco</span><span class="pill">● = valore della funzione</span></div>
+</section>
+<section class="section-title"><h2>Sezione A - Asintoti</h2><p>Nei primi due esercizi i limiti da studiare sono già indicati. Dal terzo esercizio in poi lo studente deve guardare il grafico e capire quali sono i punti importanti.</p></section>
+<!-- Reusable graph coordinate: x -4..4, y -4..4, origin 300,220, scale 50 -->
+<section class="card">
+<span class="tag">Esercizio A1 - Asintoto orizzontale guidato</span>
+<h2>I limiti da studiare sono già indicati</h2>
+<div class="grid"><div class="graphbox">
+<svg aria-label="grafico con asintoto orizzontale y uguale 2" viewbox="0 0 600 440">
+<path class="gridline" d="M100 20V420M150 20V420M200 20V420M250 20V420M300 20V420M350 20V420M400 20V420M450 20V420M500 20V420M100 20H500M100 70H500M100 120H500M100 170H500M100 220H500M100 270H500M100 320H500M100 370H500M100 420H500"></path>
+<path class="axis" d="M100 220H520M300 420V20"></path><text class="label" x="525" y="224">x</text><text class="label" x="306" y="32">y</text>
+<path class="asym" d="M100 120H500"></path><text class="asymLabel" x="430" y="114">y = 2</text><text class="smalllabel" x="282" y="124">2</text>
+<path class="curve" d="M105 126 C160 130 215 165 255 215 C280 250 295 270 300 272 C305 270 320 250 345 215 C385 165 440 130 510 126"></path>
+</svg></div>
+<div class="questions"><h3>Consegna guidata</h3><p>In questo esercizio devi studiare questi limiti:</p><ol><li><strong>lim x→−∞ f(x)</strong></li><li><strong>lim x→+∞ f(x)</strong></li></ol><p class="small">Guarda dove va la curva rossa quando ti sposti molto a sinistra e molto a destra.</p></div></div>
+<details><summary>Mostra soluzione guidata</summary><div class="answer"><ul><li>Quando <strong>x → −∞</strong>, la curva rossa si avvicina alla retta tratteggiata <strong>y = 2</strong>.</li><li>Quando <strong>x → +∞</strong>, la curva rossa si avvicina ancora alla retta tratteggiata <strong>y = 2</strong>.</li></ul><div class="ok"><strong>Risultati:</strong> lim x→−∞ f(x)=2; lim x→+∞ f(x)=2.</div></div></details>
+</section>
+<section class="card">
+<span class="tag">Esercizio A2 - Asintoto verticale guidato</span>
+<h2>I limiti laterali sono già indicati</h2>
+<div class="grid"><div class="graphbox">
+<svg aria-label="grafico con asintoto verticale x uguale 1 e asintoto orizzontale y uguale 1" viewbox="0 0 600 440">
+<path class="gridline" d="M100 20V420M150 20V420M200 20V420M250 20V420M300 20V420M350 20V420M400 20V420M450 20V420M500 20V420M100 20H500M100 70H500M100 120H500M100 170H500M100 220H500M100 270H500M100 320H500M100 370H500M100 420H500"></path>
+<path class="axis" d="M100 220H520M300 420V20"></path><text class="label" x="525" y="224">x</text><text class="label" x="306" y="32">y</text>
+<path class="asym" d="M350 20V420"></path><path class="asym" d="M100 170H500"></path><text class="asymLabel" x="358" y="38">x = 1</text><text class="asymLabel" x="430" y="164">y = 1</text><text class="smalllabel" x="344" y="238">1</text><text class="smalllabel" x="282" y="174">1</text>
+<path class="curve" d="M105 160 C160 155 210 145 260 125 C300 108 330 72 344 28"></path>
+<path class="curve" d="M356 412 C370 325 395 245 432 212 C456 191 485 181 510 176"></path>
+</svg></div>
+<div class="questions"><h3>Consegna guidata</h3><p>In questo esercizio devi studiare questi limiti:</p><ol><li><strong>lim x→−∞ f(x)</strong></li><li><strong>lim x→+∞ f(x)</strong></li><li><strong>lim x→1⁻ f(x)</strong></li><li><strong>lim x→1⁺ f(x)</strong></li></ol><p class="small">Prima guarda gli infiniti, poi avvicinati alla retta verticale x = 1.</p></div></div>
+<details><summary>Mostra soluzione guidata</summary><div class="answer"><ul><li>Per <strong>x → −∞</strong>, la curva si avvicina alla retta <strong>y = 1</strong>.</li><li>Per <strong>x → +∞</strong>, la curva si avvicina ancora alla retta <strong>y = 1</strong>.</li><li>Per <strong>x → 1⁻</strong>, arrivando da sinistra, la curva sale verso <strong>+∞</strong>.</li><li>Per <strong>x → 1⁺</strong>, arrivando da destra, la curva scende verso <strong>−∞</strong>.</li></ul><div class="ok"><strong>Risultati:</strong> lim x→−∞ f(x)=1; lim x→+∞ f(x)=1; lim x→1⁻ f(x)=+∞; lim x→1⁺ f(x)=−∞.</div></div></details>
+</section>
+<section class="card">
+<span class="tag">Esercizio A3 - Un asintoto verticale e uno orizzontale</span>
+<h2>Osserva il grafico e scegli tu i limiti da studiare</h2>
+<div class="grid"><div class="graphbox">
+<svg aria-label="grafico con asintoto verticale x uguale meno 1 e orizzontale y uguale 1" viewbox="0 0 600 440">
+<g>
+<!-- grid -->
+<path class="gridline" d="M100 20V420M150 20V420M200 20V420M250 20V420M300 20V420M350 20V420M400 20V420M450 20V420M500 20V420"></path>
+<path class="gridline" d="M100 20H500M100 70H500M100 120H500M100 170H500M100 220H500M100 270H500M100 320H500M100 370H500M100 420H500"></path>
+<path class="axis" d="M100 220H520M300 420V20"></path><text class="label" x="525" y="224">x</text><text class="label" x="306" y="32">y</text>
+<text class="smalllabel" x="235" y="238">−1</text><text class="smalllabel" x="282" y="174">1</text>
+<path class="asym" d="M250 20V420"></path><path class="asym" d="M100 170H500"></path>
+<text class="asymLabel" x="185" y="38">x = −1</text><text class="asymLabel" x="410" y="164">y = 1</text>
+<path class="curve" d="M105 176 C145 174 185 160 212 126 C228 104 236 70 239 28"></path>
+<path class="curve" d="M263 412 C272 330 295 255 335 215 C382 181 445 174 510 171"></path>
+</g></svg></div>
+<div class="questions"><h3>Consegna</h3><ol><li>Guarda il grafico e individua i punti importanti.</li><li>Scrivi quali limiti vanno studiati.</li><li>Calcola graficamente i limiti.</li></ol><p class="small">Suggerimento: inizia sempre da x → −∞ e x → +∞.</p></div></div>
+<details><summary>Mostra soluzione guidata</summary><div class="answer">
+<p>I punti da studiare sono:</p><span class="formula">x → −∞, x → +∞, x → −1⁻, x → −1⁺</span>
+<ul><li>Per <strong>x → −∞</strong>, il ramo sinistro si avvicina alla retta orizzontale <strong>y = 1</strong>. Quindi il limite vale <strong>1</strong>.</li><li>Per <strong>x → +∞</strong>, il ramo destro si avvicina ancora alla retta <strong>y = 1</strong>. Quindi il limite vale <strong>1</strong>.</li><li>Per <strong>x → −1⁻</strong>, arrivando da sinistra la curva sale senza limite. Quindi il limite vale <strong>+∞</strong>.</li><li>Per <strong>x → −1⁺</strong>, arrivando da destra la curva scende senza limite. Quindi il limite vale <strong>−∞</strong>.</li></ul>
+<div class="ok"><strong>Risultati:</strong> lim x→−∞ f(x)=1; lim x→+∞ f(x)=1; lim x→1⁻ f(x)=+∞; lim x→1⁺ f(x)=−∞.</div></div></details>
+</section>
+<section class="card"><span class="tag">Esercizio A4 - Asintoto verticale con stesso verso</span><h2>La funzione va verso +∞ da entrambi i lati</h2>
+<div class="grid"><div class="graphbox"><svg viewbox="0 0 600 440">
+<path class="gridline" d="M100 20V420M150 20V420M200 20V420M250 20V420M300 20V420M350 20V420M400 20V420M450 20V420M500 20V420M100 20H500M100 70H500M100 120H500M100 170H500M100 220H500M100 270H500M100 320H500M100 370H500M100 420H500"></path>
+<path class="axis" d="M100 220H520M300 420V20"></path><text class="label" x="525" y="224">x</text><text class="label" x="306" y="32">y</text>
+<path class="asym" d="M250 20V420"></path><path class="asym" d="M100 270H500"></path><text class="asymLabel" x="190" y="38">x = −1</text><text class="asymLabel" x="410" y="264">y = −1</text>
+<text class="smalllabel" x="235" y="238">−1</text><text class="smalllabel" x="277" y="274">−1</text>
+<path class="curve" d="M105 282 C150 288 195 250 225 160 C238 115 244 62 247 25"></path>
+<path class="curve" d="M253 25 C258 78 267 125 284 160 C318 230 390 270 510 275"></path>
+</svg></div><div class="questions"><h3>Consegna</h3><ol><li>Individua gli asintoti.</li><li>Decidi quali limiti devi studiare.</li><li>Scrivi il valore di ciascun limite.</li></ol></div></div>
+<details><summary>Mostra soluzione guidata</summary><div class="answer"><p>Si studiano:</p><span class="formula">x → −∞, x → +∞, x → −1⁻, x → −1⁺</span><ul><li>A sinistra e a destra, lontano dal centro, la curva si avvicina a <strong>y = −1</strong>.</li><li>Quindi <strong>lim x→−∞ f(x)=−1</strong> e <strong>lim x→+∞ f(x)=−1</strong>.</li><li>Vicino a <strong>x = −1</strong>, sia da sinistra sia da destra la curva sale verso <strong>+∞</strong>.</li></ul><div class="ok"><strong>Risultati:</strong> lim x→−1⁻ f(x)=+∞; lim x→−1⁺ f(x)=+∞.</div></div></details></section>
+<section class="card"><span class="tag">Esercizio A5 - Due asintoti verticali</span><h2>Il grafico ha tre rami</h2>
+<div class="grid"><div class="graphbox"><svg viewbox="0 0 600 440">
+<path class="gridline" d="M100 20V420M150 20V420M200 20V420M250 20V420M300 20V420M350 20V420M400 20V420M450 20V420M500 20V420M100 20H500M100 70H500M100 120H500M100 170H500M100 220H500M100 270H500M100 320H500M100 370H500M100 420H500"></path>
+<path class="axis" d="M100 220H520M300 420V20"></path><text class="label" x="525" y="224">x</text><text class="label" x="306" y="32">y</text>
+<path class="asym" d="M200 20V420"></path><path class="asym" d="M400 20V420"></path><path class="asym" d="M100 220H500"></path><text class="asymLabel" x="142" y="38">x = −2</text><text class="asymLabel" x="408" y="38">x = 2</text><text class="asymLabel" x="430" y="214">y = 0</text>
+<path class="curve" d="M105 205 C140 198 170 175 192 30"></path>
+<path class="curve" d="M208 412 C230 315 260 260 300 250 C340 260 370 315 392 412"></path>
+<path class="curve" d="M408 30 C430 175 465 198 510 205"></path>
+</svg></div><div class="questions"><h3>Consegna</h3><ol><li>Trova tutti i punti in cui il grafico cambia comportamento.</li><li>Studia i limiti all'infinito.</li><li>Studia i limiti laterali vicino agli asintoti verticali.</li></ol></div></div>
+<details><summary>Mostra soluzione guidata</summary><div class="answer"><p>I punti importanti sono <strong>x = −2</strong> e <strong>x = 2</strong>. Inoltre c'è l'asintoto orizzontale <strong>y = 0</strong>.</p><ul><li>Per <strong>x → −∞</strong> e <strong>x → +∞</strong>, la curva si avvicina all'asse x, cioè a <strong>y = 0</strong>.</li><li>Per <strong>x → −2⁻</strong>, il ramo sinistro sale a <strong>+∞</strong>.</li><li>Per <strong>x → −2⁺</strong>, il ramo centrale scende a <strong>−∞</strong>.</li><li>Per <strong>x → 2⁻</strong>, il ramo centrale scende a <strong>−∞</strong>.</li><li>Per <strong>x → 2⁺</strong>, il ramo destro sale a <strong>+∞</strong>.</li></ul><div class="ok"><strong>Risultati:</strong> lim x→±∞ f(x)=0; lim x→−2⁻=+∞; lim x→−2⁺=−∞; lim x→2⁻=−∞; lim x→2⁺=+∞.</div></div></details></section>
+<section class="card"><span class="tag">Esercizio A6 - Due asintoti con verso alternato</span><h2>Attenzione ai limiti destro e sinistro</h2>
+<div class="grid"><div class="graphbox"><svg viewbox="0 0 600 440">
+<path class="gridline" d="M100 20V420M150 20V420M200 20V420M250 20V420M300 20V420M350 20V420M400 20V420M450 20V420M500 20V420M100 20H500M100 70H500M100 120H500M100 170H500M100 220H500M100 270H500M100 320H500M100 370H500M100 420H500"></path>
+<path class="axis" d="M100 220H520M300 420V20"></path><text class="label" x="525" y="224">x</text><text class="label" x="306" y="32">y</text>
+<path class="asym" d="M250 20V420"></path><path class="asym" d="M400 20V420"></path><path class="asym" d="M100 120H500"></path><text class="asymLabel" x="205" y="38">x = −1</text><text class="asymLabel" x="408" y="38">x = 2</text><text class="asymLabel" x="430" y="114">y = 2</text>
+<path class="curve" d="M105 130 C155 135 205 165 232 412"></path>
+<path class="curve" d="M268 28 C287 112 315 145 340 150 C360 154 376 104 382 28"></path>
+<path class="curve" d="M418 412 C435 235 470 150 510 130"></path>
+</svg></div><div class="questions"><h3>Consegna</h3><ol><li>Non partire dai numeri: guarda prima la forma del grafico.</li><li>Quali rette tratteggiate sono importanti?</li><li>Quali limiti devi scrivere?</li></ol></div></div>
+<details><summary>Mostra soluzione guidata</summary><div class="answer"><p>Le rette importanti sono <strong>x = −1</strong>, <strong>x = 2</strong> e <strong>y = 2</strong>.</p><ul><li>Per <strong>x → −∞</strong>, la curva tende a <strong>2</strong>.</li><li>Per <strong>x → +∞</strong>, la curva tende a <strong>2</strong>.</li><li>Per <strong>x → −1⁻</strong>, la curva va verso <strong>−∞</strong>.</li><li>Per <strong>x → −1⁺</strong>, la curva va verso <strong>+∞</strong>.</li><li>Per <strong>x → 2⁻</strong>, la curva va verso <strong>+∞</strong>.</li><li>Per <strong>x → 2⁺</strong>, la curva va verso <strong>−∞</strong>.</li></ul></div></details></section>
+
+<section class="card"><span class="tag">Esercizio A8 - Esercizio più completo sugli asintoti</span><h2>Prima individua tu tutti i limiti da studiare</h2>
+<div class="grid"><div class="graphbox"><svg viewbox="0 0 600 440">
+<path class="gridline" d="M100 20V420M150 20V420M200 20V420M250 20V420M300 20V420M350 20V420M400 20V420M450 20V420M500 20V420M100 20H500M100 70H500M100 120H500M100 170H500M100 220H500M100 270H500M100 320H500M100 370H500M100 420H500"></path>
+<path class="axis" d="M100 220H520M300 420V20"></path><text class="label" x="525" y="224">x</text><text class="label" x="306" y="32">y</text>
+<path class="asym" d="M200 20V420"></path><path class="asym" d="M350 20V420"></path><path class="asym" d="M100 170H500"></path><text class="asymLabel" x="142" y="38">x = −2</text><text class="asymLabel" x="358" y="38">x = 1</text><text class="asymLabel" x="430" y="164">y = 1</text>
+<path class="curve" d="M105 176 C145 183 173 230 185 412"></path>
+<path class="curve" d="M216 28 C232 108 255 158 280 175 C305 190 324 128 334 28"></path>
+<path class="curve" d="M366 412 C380 302 413 202 510 176"></path>
+</svg></div><div class="questions"><h3>Consegna</h3><ol><li>Scrivi l'elenco completo dei limiti da studiare.</li><li>Rispondi senza usare formule analitiche.</li><li>Spiega sempre se guardi da sinistra o da destra.</li></ol></div></div>
+<details><summary>Mostra soluzione guidata</summary><div class="answer"><p>Elenco completo:</p><span class="formula">x → −∞, x → +∞, x → −2⁻, x → −2⁺, x → 1⁻, x → 1⁺</span><ul><li>Agli infiniti la curva tende a <strong>y = 1</strong>.</li><li>Per <strong>x → −2⁻</strong>: <strong>−∞</strong>.</li><li>Per <strong>x → −2⁺</strong>: <strong>+∞</strong>.</li><li>Per <strong>x → 1⁻</strong>: <strong>+∞</strong>.</li><li>Per <strong>x → 1⁺</strong>: <strong>−∞</strong>.</li></ul></div></details></section>
+<section class="section-title"><h2>Sezione B - Buchi e discontinuità a salto</h2><p>Qui non sempre c'è un asintoto. Bisogna distinguere il limite dal valore della funzione.</p></section>
+<section class="card"><span class="tag">Esercizio B1 - Buco semplice</span><h2>La curva arriva allo stesso punto, ma il punto non c'è</h2>
+<div class="grid"><div class="graphbox"><svg viewbox="0 0 600 440">
+<path class="gridline" d="M100 20V420M150 20V420M200 20V420M250 20V420M300 20V420M350 20V420M400 20V420M450 20V420M500 20V420M100 20H500M100 70H500M100 120H500M100 170H500M100 220H500M100 270H500M100 320H500M100 370H500M100 420H500"></path>
+<path class="axis" d="M100 220H520M300 420V20"></path><text class="label" x="525" y="224">x</text><text class="label" x="306" y="32">y</text>
+<path class="curve" d="M110 340 L490 80"></path><circle class="hole" cx="350" cy="175" r="7"></circle><text class="smalllabel" x="354" y="198">buco</text><text class="smalllabel" x="344" y="238">1</text><text class="smalllabel" x="281" y="178">1</text>
+</svg></div><div class="questions"><h3>Consegna</h3><ol><li>Trova il punto particolare.</li><li>Studia il limite da sinistra e da destra.</li><li>Chiediti se la funzione è definita in quel punto.</li></ol></div></div>
+<details><summary>Mostra soluzione guidata</summary><div class="answer"><p>Il punto particolare è il <strong>buco</strong>, in corrispondenza di <strong>x = 1</strong>.</p><ul><li>Da sinistra la curva arriva al valore <strong>y = 1</strong>.</li><li>Da destra la curva arriva allo stesso valore <strong>y = 1</strong>.</li><li>Quindi il limite esiste e vale <strong>1</strong>.</li><li>Però il pallino è vuoto: la funzione in quel punto non è definita.</li></ul><div class="ok"><strong>Risultato:</strong> lim x→1 f(x)=1, ma f(1) non esiste.</div></div></details></section>
+<section class="card"><span class="tag">Esercizio B2 - Buco con punto pieno diverso</span><h2>Il limite e il valore della funzione non coincidono</h2>
+<div class="grid"><div class="graphbox"><svg viewbox="0 0 600 440">
+<path class="gridline" d="M100 20V420M150 20V420M200 20V420M250 20V420M300 20V420M350 20V420M400 20V420M450 20V420M500 20V420M100 20H500M100 70H500M100 120H500M100 170H500M100 220H500M100 270H500M100 320H500M100 370H500M100 420H500"></path>
+<path class="axis" d="M100 220H520M300 420V20"></path><text class="label" x="525" y="224">x</text><text class="label" x="306" y="32">y</text>
+<path class="curve" d="M110 330 C180 260 250 210 300 170 C360 122 430 105 500 95"></path><circle class="hole" cx="300" cy="170" r="7"></circle><circle class="dot" cx="300" cy="320" r="7"></circle><text class="smalllabel" x="306" y="168">buco</text><text class="smalllabel" x="308" y="322">f(0)</text>
+</svg></div><div class="questions"><h3>Consegna</h3><ol><li>Individua il valore a cui tende la curva.</li><li>Individua il valore effettivo della funzione.</li><li>Scrivi limite sinistro, limite destro e f(0).</li></ol></div></div>
+<details><summary>Mostra soluzione guidata</summary><div class="answer"><ul><li>Il buco è sull'asse y, quindi il punto da studiare è <strong>x = 0</strong>.</li><li>Da sinistra e da destra la curva si avvicina al buco, che ha altezza circa <strong>y = 1</strong>.</li><li>Quindi <strong>lim x→0⁻ f(x)=1</strong> e <strong>lim x→0⁺ f(x)=1</strong>.</li><li>Il pallino pieno è più in basso, circa a <strong>y = −2</strong>. Quindi <strong>f(0)=−2</strong>.</li></ul><div class="ok"><strong>Idea chiave:</strong> il limite guarda dove va la curva, non dove si trova il pallino pieno.</div></div></details></section>
+<section class="card"><span class="tag">Esercizio B3 - Salto</span><h2>Da sinistra e da destra si arriva a due altezze diverse</h2>
+<div class="grid"><div class="graphbox"><svg viewbox="0 0 600 440">
+<path class="gridline" d="M100 20V420M150 20V420M200 20V420M250 20V420M300 20V420M350 20V420M400 20V420M450 20V420M500 20V420M100 20H500M100 70H500M100 120H500M100 170H500M100 220H500M100 270H500M100 320H500M100 370H500M100 420H500"></path>
+<path class="axis" d="M100 220H520M300 420V20"></path><text class="label" x="525" y="224">x</text><text class="label" x="306" y="32">y</text>
+<path class="curve" d="M110 270 C170 255 225 240 295 220"></path><circle class="hole" cx="300" cy="220" r="7"></circle><path class="curve" d="M305 120 C360 110 430 95 500 70"></path><circle class="dot" cx="300" cy="120" r="7"></circle><text class="smalllabel" x="305" y="238">0</text>
+</svg></div><div class="questions"><h3>Consegna</h3><ol><li>Trova il punto in cui c'è il salto.</li><li>Leggi il limite da sinistra.</li><li>Leggi il limite da destra.</li><li>Decidi se il limite complessivo esiste.</li></ol></div></div>
+<details><summary>Mostra soluzione guidata</summary><div class="answer"><ul><li>Il salto è in <strong>x = 0</strong>.</li><li>Arrivando da sinistra, la curva si avvicina a <strong>y = 0</strong>.</li><li>Arrivando da destra, la curva parte da <strong>y = 2</strong>.</li><li>I due limiti laterali sono diversi, quindi il limite per <strong>x → 0</strong> non esiste.</li></ul><div class="ok"><strong>Risultati:</strong> lim x→0⁻ f(x)=0; lim x→0⁺ f(x)=2; lim x→0 f(x) non esiste.</div></div></details></section>
+<section class="card"><span class="tag">Esercizio B4 - Grafico misto: buco e salto</span><h2>Prima trova tu tutti i punti particolari</h2>
+<div class="grid"><div class="graphbox"><svg viewbox="0 0 600 440">
+<path class="gridline" d="M100 20V420M150 20V420M200 20V420M250 20V420M300 20V420M350 20V420M400 20V420M450 20V420M500 20V420M100 20H500M100 70H500M100 120H500M100 170H500M100 220H500M100 270H500M100 320H500M100 370H500M100 420H500"></path>
+<path class="axis" d="M100 220H520M300 420V20"></path><text class="label" x="525" y="224">x</text><text class="label" x="306" y="32">y</text>
+<path class="curve" d="M110 320 C165 290 215 250 250 220 C275 198 288 184 300 170"></path><circle class="hole" cx="250" cy="220" r="7"></circle><circle class="dot" cx="250" cy="320" r="7"></circle>
+<path class="curve" d="M305 100 C355 105 410 120 500 150"></path><circle class="dot" cx="300" cy="100" r="7"></circle><circle class="hole" cx="300" cy="170" r="7"></circle>
+<text class="smalllabel" x="238" y="238">x=-1</text><text class="smalllabel" x="306" y="188">x=0</text>
+</svg></div><div class="questions"><h3>Consegna</h3><ol><li>Individua tutti i punti particolari.</li><li>Per ogni punto studia limite sinistro e limite destro.</li><li>Distingui sempre limite e valore della funzione.</li></ol></div></div>
+<details><summary>Mostra soluzione guidata</summary><div class="answer"><p>I punti particolari sono <strong>x = −1</strong> e <strong>x = 0</strong>.</p><ul><li>In <strong>x = −1</strong> c'è un buco con un punto pieno diverso. La curva da sinistra e da destra tende a <strong>0</strong>, ma il valore della funzione è circa <strong>−2</strong>.</li><li>In <strong>x = 0</strong> c'è un salto: da sinistra la curva tende circa a <strong>1</strong>, da destra tende circa a <strong>2,4</strong>. Quindi il limite complessivo non esiste.</li></ul><div class="ok"><strong>Idea chiave:</strong> buco = limite spesso esiste; salto = limite sinistro e destro diversi.</div></div></details></section>
+<section class="box"><h2>Tabella finale da far compilare agli studenti</h2><p>Per ogni grafico si può usare questa tabella.</p><table class="table"><tr><th>Cosa osservo?</th><th>Limite da studiare</th><th>Valore</th><th>Perché?</th></tr><tr><td>Comportamento a sinistra</td><td>lim x→−∞ f(x)</td><td></td><td></td></tr><tr><td>Comportamento a destra</td><td>lim x→+∞ f(x)</td><td></td><td></td></tr><tr><td>Punto particolare 1</td><td>lim x→a⁻ / lim x→a⁺</td><td></td><td></td></tr><tr><td>Punto particolare 2</td><td>lim x→b⁻ / lim x→b⁺</td><td></td><td></td></tr></table></section>
+</main><footer>Pagina didattica pronta per uso in classe o su GitHub Pages.</footer>
+</body>
+</html>
